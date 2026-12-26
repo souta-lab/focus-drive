@@ -4,7 +4,7 @@
 
 ### Find your flow.
 
-自動前進するオープンホイールのF1マシンを操りながら、指定されたTargetだけに反応する——
+自動前進するオープンホイールのF1マシンを操りながら、指定されたTargetだけに反応する、
 **運転 × 注意の二重課題** を鍛える、ローカルファーストのブラウザゲーム。
 
 ![PlayCanvas](https://img.shields.io/badge/PlayCanvas-FF6B35?logo=playcanvas&logoColor=fff)
@@ -21,11 +21,11 @@
 
 ## ✨ 特徴
 
-- 🏁 **二重課題トレーニング** — 運転（Road）とTarget反応（Sign）の2軸を同時処理。成績に応じて両軸の難易度が独立に適応する
-- ⚡ **イベントが走りに効く** — Power Zone通過で+24%加速、Gate +10%、Obstacle回避 +8%／接触は-34%減速＋衝撃。**Drive Score = 道路内55% + イベント45%**
-- 📊 **研究互換の指標を分離保持** — navigation.accuracy やClassic staircaseは道路のみで計算し、ゲーム用スコアと混ぜない
-- 📴 **ローカルファーストPWA** — アカウント・APIキー不要。保存はIndexedDB、Service Workerでオフラインでも全行程が動く
-- 🎲 **再現可能な検証** — ユニットテスト109件＋実ブラウザE2E・ベンチマーク。実測 180秒ミッション平均60 FPS（RX 6400 / WebGL2 / Chrome）
+- 🏁 **二重課題トレーニング**: 運転（Road）とTarget反応（Sign）の2軸を同時処理。成績に応じて両軸の難易度が独立に適応する
+- ⚡ **イベントが走りに効く**: Power Zone通過で+24%加速、Gate +10%、Obstacle回避 +8%／接触は-34%減速＋衝撃。**Drive Score = 道路内55% + イベント45%**
+- 📊 **研究互換の指標を分離保持**: navigation.accuracy やClassic staircaseは道路のみで計算し、ゲーム用スコアと混ぜない
+- 📴 **ローカルファーストPWA**: アカウント・APIキー不要。保存はIndexedDB、Service Workerでオフラインでも全行程が動く
+- 🎲 **再現可能な検証**: ユニットテスト109件＋実ブラウザE2E・ベンチマーク。実測 180秒ミッション平均60 FPS（RX 6400 / WebGL2 / Chrome）
 
 ---
 
