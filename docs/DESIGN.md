@@ -1,4 +1,4 @@
-# FOCUS DRIVE — EndeavorOTC高忠実度再現設計書 v2.0
+# FOCUS DRIVE: EndeavorOTC高忠実度再現設計書 v2.0
 
 > **設計日**: 2026-10-18  
 > **状態**: 個人開発向け実装指示書 / 未実装  
@@ -157,10 +157,10 @@
 
 |ルート案|見た目|ドライブの気持ちよさ|計測時の制約|
 |---|---|---|---|
-|W1 — Coastal Dawn|朝焼けの海岸・遠景の橋|穏やかな流れ、ロードスターの解放感|中央注視点の背後に眩しい太陽を置かない|
-|W2 — Alpine Pass|山岳ロード・森林・岩肌|連続コーナー、峠を抜ける感覚|樹木や標識がGo/No-Go刺激と似ない|
-|W3 — Night Express|都会の夜景・高架道路|反射とネオン、滑らかな疾走感|点滅広告や巨大な光の変化を出さない|
-|W4 — Sky Circuit|架空の未来道路・雲上の景観|非現実的な景色による達成感|視覚刺激の可読性・画面輝度を統制|
+|W1, Coastal Dawn|朝焼けの海岸・遠景の橋|穏やかな流れ、ロードスターの解放感|中央注視点の背後に眩しい太陽を置かない|
+|W2, Alpine Pass|山岳ロード・森林・岩肌|連続コーナー、峠を抜ける感覚|樹木や標識がGo/No-Go刺激と似ない|
+|W3, Night Express|都会の夜景・高架道路|反射とネオン、滑らかな疾走感|点滅広告や巨大な光の変化を出さない|
+|W4, Sky Circuit|架空の未来道路・雲上の景観|非現実的な景色による達成感|視覚刺激の可読性・画面輝度を統制|
 
 **道路生成は同じ数学モデル**を共有し、ワールドごとに演出/環境を差し替える。各Worldの生体認知課題は「外観によって難易度が変わるか」の検証ができるようログにコースIDを保存。見た目によって成績が有意に変わる場合、計測上は同じ条件としてまとめない。
 
@@ -292,7 +292,7 @@ SCHEDULED → SHOWN → HIDDEN → CLOSED
 - 正しい刺激は開始画面、ポーズ画面、必要なら小型HUDへ表示。
 - World 3/4は固定の正解パターンを「公式」と断定せず、将来のゲームプレイ観測で修正できるようデータ駆動にする。
 
-## 6. 適応難易度 — 最重要実装
+## 6. 適応難易度: 最重要実装
 
 ### 6.1 原研究に基づく原理 [R]
 
@@ -465,7 +465,7 @@ flowchart TD
 - **15 Guidesで新World解放**。ワールド解放の目安は原作説明で平均約4週間だが、個人差があるため固定経過時間ゲートにはしない。
 - **全World開放でExpert Mode**。解放済Worldの再挑戦、過去スコア更新、Goals、Costumes、Collectionを継続。
 
-### 8.2 Guide capture — 最重要の進捗演出
+### 8.2 Guide capture: 最重要の進捗演出
 
 車版ではGuideを**追跡対象ビーコン**に変換。精密3D車の前方に専用ビーコンが現れ、ルーフ/フロントから薄い光線が伸びて追尾する。プレイヤーは対象をクリックしない。
 
@@ -879,7 +879,7 @@ export interface MissionSummary {
 
 ## 16. 実装ロードマップ
 
-### v0.1 — 車で遊べるEndeavorOTC本編の垂直スライス
+### v0.1: 車で遊べるEndeavorOTC本編の垂直スライス
 
 1. PlayCanvas + TypeScript + Vite、WebGL2（WebGPUは切替式）。
 2. Sketchfab CC BYの精密車モデル1台（優先S2000）。ロード、LOD、PBR、ホイール、カメラ、ロードシェーダー。
@@ -892,7 +892,7 @@ export interface MissionSummary {
 
 **Done**: ブラウザを開いてスポーツカーで3分走り、道路要素を回避しながら正しいターゲットを押し、Guideを捕獲してGarageへ戻れる。
 
-### v0.2 — EndeavorOTC固有の進行を完成
+### v0.2: EndeavorOTC固有の進行を完成
 
 1. Baseline → 最低5 Training → Challengeの状態遷移。
 2. 15 GuidesでWorld解放、World 1/2のTarget規則。
@@ -900,7 +900,7 @@ export interface MissionSummary {
 4. Mission Minutesの10分カウント、15 Missions周期のFocus-likeカード。
 5. 4 Worldの景観、Road Event設定、車種追加/カラー変更。
 
-### v0.3 — アルゴリズム高忠実度化
+### v0.3: アルゴリズム高忠実度化
 
 1. NeuroRacer Classicを別プロファイルで実装し、200/54レベル、180秒、400ms、2/2.5/3秒、80%staircaseを検証。
 2. OTC continuousAdapterのBayesian/EWMA推定、2軸独立更新。
@@ -908,7 +908,7 @@ export interface MissionSummary {
 4. 研究のNavigation80%、Targeting RT、d′、World/Mission補正、Robust scaling、合成指標の処理。
 5. 公式プレイの観測差分を元にGuide・適応係数を再調整。
 
-### v0.4 — Webゲームとして仕上げる
+### v0.4: Webゲームとして仕上げる
 
 1. PWA、端末別較正、タッチ/チルト、コントローラー設定。
 2. GPU/CPU負荷の最適化、GLBアセット圧縮、FPS品質プリセット。
@@ -916,7 +916,7 @@ export interface MissionSummary {
 4. フレーム計時、刺激提示、タップ判定の実機計測。
 5. Playwright E2E、ゲームパッドとデバイスモーションの実機検証。
 
-### v1.0 — 最終的な再現性検証
+### v1.0: 最終的な再現性検証
 
 1. IFU由来の全仕様を受け入れテストで満たす。
 2. 世界ごとのTarget規則とGuide達成条件を原作プレイの観測で検証。
@@ -960,7 +960,7 @@ export interface MissionSummary {
 
 ---
 
-## 18A. リバースエンジニアリング計画 — 公開情報＋本人プレイの観測
+## 18A. リバースエンジニアリング計画: 公開情報＋本人プレイの観測
 
 内部アルゴリズムが公開されていなくても、**入出力の観測から近似精度を上げる**。
 
@@ -982,7 +982,7 @@ export interface MissionSummary {
 
 ## 19. 参考資料 / 一次資料URL
 
-0. **EndeavorOTC Instructions for Use, 2025 edition（最優先）**: https://www.endeavorotc.com/wp-content/uploads/2025/04/EndeavorOTC-IFU-5015-3.0.0.pdf — 操作p10、Daily Treatment p11、Guide/World/Expert p12、Main Hub p13。
+0. **EndeavorOTC Instructions for Use, 2025 edition（最優先）**: https://www.endeavorotc.com/wp-content/uploads/2025/04/EndeavorOTC-IFU-5015-3.0.0.pdf, 操作p10、Daily Treatment p11、Guide/World/Expert p12、Main Hub p13。
 
 1. Anguera et al. (2013), **Video game training enhances cognitive control in older adults**, *Nature*, 501, 97–101. DOI: https://doi.org/10.1038/nature12486 / 本文と補足資料のPDF（35ページ）: https://web.uvic.ca/~dbub/Cognition_Action/TopicsCognition%26Action_files/Video%20game%20training%20enhances%20cognitive%20control%20in%20older%20adults.pdf
 2. PMC版同論文: https://pmc.ncbi.nlm.nih.gov/articles/PMC3983066/

@@ -1,4 +1,4 @@
-# FOCUS DRIVE — 検証方法
+# FOCUS DRIVE: 検証方法
 
 ## 論理とブラウザ実測を分離する
 
