@@ -13,9 +13,9 @@ pnpm run deploy:workers
 
 これは次の3つを順に実行します。
 
-1. `pnpm build` — strict tsc、忠実度Manifest/再構成プロファイルの公開、credits生成とGLBハッシュ検証、Viteビルド、**Service Worker生成**
-2. `node scripts/build-workers-output.mjs` — `dist/` を静的アセットとして、`worker/index.js` をWorkerバンドルとして Build Output Specification（`.cloudflare/output/v0/`）に書き出す
-3. `cf deploy --prebuilt` — 仕様ツリーをそのままアップロード
+1. `pnpm build`: strict tsc、忠実度Manifest/再構成プロファイルの公開、credits生成とGLBハッシュ検証、Viteビルド、**Service Worker生成**
+2. `node scripts/build-workers-output.mjs`: `dist/` を静的アセットとして、`worker/index.js` をWorkerバンドルとして Build Output Specification（`.cloudflare/output/v0/`）に書き出す
+3. `cf deploy --prebuilt`: 仕様ツリーをそのままアップロード
 
 バインディングは `ASSETS`（静的アセット）と `DB`（D1, id `7b1c9678-c1fb-4646-bd2b-c9f1755352fe`）。別のD1を使う場合は `FOCUS_DRIVE_D1_ID` で上書きします。
 
@@ -32,9 +32,9 @@ pnpm run deploy:workers
 
 ## 設定
 
-- `cloudflare.config.ts` — Worker 名 `focus-drive`、`compatibilityDate`、`observability`、SPA 用の `assets.notFoundHandling: "single-page-application"`
-- `scripts/build-workers-output.mjs` — `writeAssets` / `writeWorkerConfig`（bundle 無し = assets-only）/ `writeRootConfig` を `@cloudflare/build-output-utils` から呼び出し
-- `.gitignore` — `.cloudflare/output` と wrangler 関連を除外
+- `cloudflare.config.ts`: Worker 名 `focus-drive`、`compatibilityDate`、`observability`、SPA 用の `assets.notFoundHandling: "single-page-application"`
+- `scripts/build-workers-output.mjs`: `writeAssets` / `writeWorkerConfig`（bundle 無し = assets-only）/ `writeRootConfig` を `@cloudflare/build-output-utils` から呼び出し
+- `.gitignore`: `.cloudflare/output` と wrangler 関連を除外
 
 `wrangler` 関連のビルドスクリプト（`workerd`）は `pnpm-workspace.yaml` の `allowBuilds` で許可しています。
 

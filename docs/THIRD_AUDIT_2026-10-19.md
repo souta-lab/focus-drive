@@ -1,4 +1,4 @@
-# FOCUS DRIVE — 第三監査 (2026-10-19)
+# FOCUS DRIVE: 第三監査 (2026-10-19)
 
 対象: `/home/s0u7a/projects/focus-drive`  
 方式: Remote Desktop Commanderで最新版コードを調査、再現可能な問題を直接修正、追加のユニットテストを実装。Gitリポジトリ/PRの作成なし。

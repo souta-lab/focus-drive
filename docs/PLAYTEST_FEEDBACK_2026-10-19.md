@@ -11,7 +11,7 @@
 | コースが単調 | 100m距離標、120mバナー、360mゲート看板、500mチェッカー帯、640m風車、180m路面セクター、12m縁石を追加。中心線・評価幅・イベント距離は不変 | [course-landmark.png](verification/course-landmark.png) |
 | 音やエフェクトがない | WebAudio合成のエンジン／風／タイヤ音＋HIT・MISS・Gate・Power Zone・Impact・Guideの効果音。画面フラッシュ・加速ライン・揺れ。音は既定ON、設定でOFF | AudioContext `running`、`fx-power`/`fx-wall`クラスを実ブラウザで確認 |
 | 最初からGo/No-Goと操縦を同時に | 初回から180秒の二重課題（Baseline）。研究用の60秒×3分割Baselineはエンジン構成として残存 | E2E「mission brief starts the dual task immediately」 |
-| 集中できる、これはいい | 既存の自動前進・二重課題・ガイド・Drive Scoreを維持 | — |
+| 集中できる、これはいい | 既存の自動前進・二重課題・ガイド・Drive Scoreを維持 | - |
 
 ## 副次的に直したもの
 
